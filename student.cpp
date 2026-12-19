@@ -1,4 +1,15 @@
-#include <iostream>
 
-using namespace std;
+#include "Student.h"
 
+Student::Student(string n, int i) {
+    name = n;
+    id = i;
+}
+
+string Student::getName() {
+    return name;
+}
+
+int Student::getID() {
+    return id;
+}
