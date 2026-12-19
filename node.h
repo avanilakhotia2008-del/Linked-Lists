@@ -6,16 +6,16 @@ class Student; // forward declaration
 
 class Node {
  private: // private variables
-    Student* student;
-    Node* next;
+  Student* student; // pointer to student object 
+  Node* next; // pointer to the next noce 
 
  public: // the public functions, these will be used in node.cpp
-    Node(Student*); 
-    ~Node();
+  Node(Student*);  // initializes the node with a student pointer 
+  ~Node(); // destructor: cleans up the node 
 
-    Node* getNext();
-    Student* getStudent();
-    void setNext(Node*);
+  Node* getNext(); // returns the pointer to the next node 
+  Student* getStudent(); // returns the pointer to the student 
+  void setNext(Node*); // set the pointer to the next node 
 };
 
 #endif
