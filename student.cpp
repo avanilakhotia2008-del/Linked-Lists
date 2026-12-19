@@ -1,5 +1,5 @@
 
-#include "Student.h"
+#include "student.h"
 
 Student::Student(string n, int i) {
     name = n;
